@@ -1,0 +1,287 @@
+[
+  {
+    "id": 86,
+    "question": "Choose the correct edit for the sentence: Every students must carry an identity card.",
+    "options": {
+      "A": "students → student",
+      "B": "Every → Each of",
+      "C": "must → has to",
+      "D": "an → a"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "students → student",
+      "correctPart": "students → student",
+      "explanation": [
+        "Every takes a singular countable noun. Rule: Every + singular noun.",
+        "Correct sentence: Every student must carry an identity card."
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "question": "Choose the correct edit for the sentence: She do not like wasting food.",
+    "options": {
+      "A": "do → does",
+      "B": "not → no",
+      "C": "like → likes",
+      "D": "wasting → waste"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "do → does",
+      "correctPart": "do → does",
+      "explanation": [
+        "She is third-person singular, so the auxiliary is 'does'. Rule: He/she/it + does not + V1.",
+        "Correct sentence: She does not like wasting food."
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "question": "Choose the correct edit for the sentence: The information provided by the officer were useful.",
+    "options": {
+      "A": "were → was",
+      "B": "information → informations",
+      "C": "useful → usefully",
+      "D": "provided → providing"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "were → was",
+      "correctPart": "were → was",
+      "explanation": [
+        "Information is an uncountable singular noun. Rule: Information + singular verb.",
+        "Correct sentence: The information provided by the officer was useful."
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "question": "Choose the correct edit for the sentence: He is senior than me in the office.",
+    "options": {
+      "A": "than → to",
+      "B": "senior → more senior",
+      "C": "me → I",
+      "D": "in → at"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "than → to",
+      "correctPart": "than → to",
+      "explanation": [
+        "Senior is followed by 'to', not 'than'. Rule: Senior to, junior to, superior to, inferior to.",
+        "Correct sentence: He is senior to me in the office."
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "question": "Choose the correct edit for the sentence: Neither of the boys have submitted the form.",
+    "options": {
+      "A": "have → has",
+      "B": "boys → boy",
+      "C": "the → a",
+      "D": "submitted → submit"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "have → has",
+      "correctPart": "have → has",
+      "explanation": [
+        "Neither is treated as singular in standard examination grammar. Rule: Neither of + plural noun + singular verb.",
+        "Correct sentence: Neither of the boys has submitted the form."
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "question": "Choose the correct edit for the sentence: The teacher gave us many advice.",
+    "options": {
+      "A": "many → much",
+      "B": "advice → advices",
+      "C": "gave → give",
+      "D": "us → we"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "many → much",
+      "correctPart": "many → much",
+      "explanation": [
+        "Advice is an uncountable noun. Rule: Much + uncountable noun.",
+        "Correct sentence: The teacher gave us much advice."
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "question": "Choose the correct edit for the sentence: She has been living here since five years.",
+    "options": {
+      "A": "since → for",
+      "B": "has → had",
+      "C": "living → lived",
+      "D": "here → there"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "since → for",
+      "correctPart": "since → for",
+      "explanation": [
+        "Five years is a duration, not a starting point. Rule: Since = starting point; for = period of time.",
+        "Correct sentence: She has been living here for five years."
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "question": "Choose the correct edit for the sentence: One of my friend has won the prize.",
+    "options": {
+      "A": "friend → friends",
+      "B": "has → have",
+      "C": "my → mine",
+      "D": "won → win"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "friend → friends",
+      "correctPart": "friend → friends",
+      "explanation": [
+        "One of is followed by a plural noun. Rule: One of + plural noun + singular verb.",
+        "Correct sentence: One of my friends has won the prize."
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "question": "Choose the correct edit for the sentence: He asked me where was I going.",
+    "options": {
+      "A": "was I → I was",
+      "B": "asked → said",
+      "C": "where → that",
+      "D": "going → go"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "was I → I was",
+      "correctPart": "was I → I was",
+      "explanation": [
+        "An indirect question follows normal statement word order. Rule: Question word + subject + verb.",
+        "Correct sentence: He asked me where I was going."
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "question": "Choose the correct edit for the sentence: The scenery of this place are beautiful.",
+    "options": {
+      "A": "are → is",
+      "B": "scenery → sceneries",
+      "C": "beautiful → beautifully",
+      "D": "this → these"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "are → is",
+      "correctPart": "are → is",
+      "explanation": [
+        "Scenery is an uncountable singular noun. Rule: Scenery + singular verb.",
+        "Correct sentence: The scenery of this place is beautiful."
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "question": "Choose the missing word for the sentence: She is interested learning foreign languages.",
+    "options": {
+      "A": "in",
+      "B": "at",
+      "C": "on",
+      "D": "for"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "Missing word = in",
+      "correctPart": "Missing word = in",
+      "explanation": [
+        "Interested is followed by the preposition 'in'. Rule: Interested in + noun/V-ing.",
+        "Correct sentence: She is interested in learning foreign languages."
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "question": "Choose the missing word for the sentence: The students were asked submit their assignments.",
+    "options": {
+      "A": "to",
+      "B": "for",
+      "C": "that",
+      "D": "with"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "Missing word = to",
+      "correctPart": "Missing word = to",
+      "explanation": [
+        "Asked is followed by the to-infinitive when expressing a request or instruction. Rule: Asked + to + V1.",
+        "Correct sentence: The students were asked to submit their assignments."
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "question": "Choose the missing word for the sentence: He has been working this company since 2020.",
+    "options": {
+      "A": "in",
+      "B": "on",
+      "C": "for",
+      "D": "by"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "Missing word = in",
+      "correctPart": "Missing word = in",
+      "explanation": [
+        "The source gives 'in' as the missing preposition. 'At this company' is also idiomatic in many contexts. Rule: Work in/at an organisation.",
+        "Correct sentence: He has been working in this company since 2020."
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "question": "Choose the missing word for the sentence: We should take care our environment.",
+    "options": {
+      "A": "of",
+      "B": "for",
+      "C": "with",
+      "D": "to"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "Missing word = of",
+      "correctPart": "Missing word = of",
+      "explanation": [
+        "'Take care of' is a fixed expression. Rule: Take care of + noun/pronoun.",
+        "Correct sentence: We should take care of our environment."
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "question": "Choose the missing word for the sentence: The teacher congratulated me my success.",
+    "options": {
+      "A": "on",
+      "B": "for",
+      "C": "at",
+      "D": "with"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "Missing word = on",
+      "correctPart": "Missing word = on",
+      "explanation": [
+        "Congratulate someone on an achievement. Rule: Congratulate + person + on + achievement.",
+        "Correct sentence: The teacher congratulated me on my success."
+      ]
+    }
+  }
+]
