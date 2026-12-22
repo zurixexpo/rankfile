@@ -1,0 +1,287 @@
+[
+  {
+    "id": 51,
+    "question": "Riya said, \"I am preparing for my examination.\"",
+    "options": {
+      "A": "Riya said that I am preparing for my examination.",
+      "B": "Riya said that she was preparing for her examination.",
+      "C": "Riya said that she is preparing for my examination.",
+      "D": "Riya says that she was preparing for her examination."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Present continuous changes to past continuous when the reporting verb is in the past. Rule: Am/is/are + V-ing → was/were + V-ing.",
+        "Correct answer: Riya said that she was preparing for her examination."
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "question": "The teacher said to the students, \"Do not make noise.\"",
+    "options": {
+      "A": "The teacher told the students do not make noise.",
+      "B": "The teacher ordered the students not to make noise.",
+      "C": "The teacher said that the students did not make noise.",
+      "D": "The teacher asked the students that not make noise."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "A negative command takes not to + V1. Rule: Ordered/told + object + not to + V1.",
+        "Correct answer: The teacher ordered the students not to make noise."
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "question": "He said to me, \"Where do you live?\"",
+    "options": {
+      "A": "He asked me where I lived.",
+      "B": "He asked me where did I live.",
+      "C": "He told me where I live.",
+      "D": "He asked where do I live."
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Reported questions use statement word order. Rule: Question word + subject + verb.",
+        "Correct answer: He asked me where I lived."
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "question": "Mother said, \"The earth revolves around the sun.\"",
+    "options": {
+      "A": "Mother said that the earth revolved around the sun.",
+      "B": "Mother said that the earth revolves around the sun.",
+      "C": "Mother told that the earth had revolved around the sun.",
+      "D": "Mother says that the earth revolved around the sun."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Universal truths retain their original tense. Rule: Universal truth → no tense backshift.",
+        "Correct answer: Mother said that the earth revolves around the sun."
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "question": "Rahul said to me, \"Have you completed your work?\"",
+    "options": {
+      "A": "Rahul asked me if I had completed my work.",
+      "B": "Rahul asked me have I completed my work.",
+      "C": "Rahul told me if I completed my work.",
+      "D": "Rahul asked that I have completed my work."
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Present perfect changes to past perfect, and yes/no questions use if or whether. Rule: Have/has + V3 → had + V3.",
+        "Correct answer: Rahul asked me if I had completed my work."
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "question": "The doctor said to the patient, \"Take these medicines regularly.\"",
+    "options": {
+      "A": "The doctor told the patient that take those medicines regularly.",
+      "B": "The doctor advised the patient to take those medicines regularly.",
+      "C": "The doctor said the patient to take these medicines regularly.",
+      "D": "The doctor asked that the patient takes those medicines regularly."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "The sentence expresses advice. Rule: Advised + object + to + V1.",
+        "Correct answer: The doctor advised the patient to take those medicines regularly."
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "question": "She said, \"I have finished my homework.\"",
+    "options": {
+      "A": "She said that she has finished her homework.",
+      "B": "She said that she had finished her homework.",
+      "C": "She said that I had finished my homework.",
+      "D": "She told that she finished her homework."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Present perfect changes to past perfect. Rule: Have/has + V3 → had + V3.",
+        "Correct answer: She said that she had finished her homework."
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "question": "The boy said, \"What a beautiful painting!\"",
+    "options": {
+      "A": "The boy exclaimed that it was a very beautiful painting.",
+      "B": "The boy said that what a beautiful painting.",
+      "C": "The boy asked if it was a beautiful painting.",
+      "D": "The boy told that the painting is beautiful."
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "An exclamatory sentence expressing admiration uses exclaimed that. Rule: What a/an → exclaimed that it was very.",
+        "Correct answer: The boy exclaimed that it was a very beautiful painting."
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "question": "He said to me, \"Please help me.\"",
+    "options": {
+      "A": "He ordered me that help him.",
+      "B": "He requested me to help him.",
+      "C": "He said me to help him.",
+      "D": "He asked that I helped him."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Please indicates a polite request. Rule: Requested + object + to + V1.",
+        "Correct answer: He requested me to help him."
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "question": "The teacher said, \"Honesty is the best policy.\"",
+    "options": {
+      "A": "The teacher said that honesty was the best policy.",
+      "B": "The teacher said that honesty is the best policy.",
+      "C": "The teacher told honesty had been the best policy.",
+      "D": "The teacher said honesty will be the best policy."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Honesty is the best policy is a general truth, so its tense remains unchanged. Rule: General truth → no backshift.",
+        "Correct answer: The teacher said that honesty is the best policy."
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "question": "She said to him, \"Why are you late?\"",
+    "options": {
+      "A": "She asked him why was he late.",
+      "B": "She asked him why he was late.",
+      "C": "She told him why he is late.",
+      "D": "She asked why are you late."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "The question becomes an indirect question, with normal subject-verb order. Rule: Why + subject + verb.",
+        "Correct answer: She asked him why he was late."
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "question": "Father said to me, \"You will succeed if you work hard.\"",
+    "options": {
+      "A": "Father told me that I would succeed if I worked hard.",
+      "B": "Father told me that you will succeed if you work hard.",
+      "C": "Father said me that I would succeed.",
+      "D": "Father asked me if I will succeed."
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Will changes to would, and work changes to worked when backshift applies. Rule: Will → would; present simple → past simple.",
+        "Correct answer: Father told me that I would succeed if I worked hard."
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "question": "The officer said to the clerk, \"Bring the file immediately.\"",
+    "options": {
+      "A": "The officer requested that the clerk brought the file.",
+      "B": "The officer ordered the clerk to bring the file immediately.",
+      "C": "The officer said the clerk bring the file.",
+      "D": "The officer told that the file was brought."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "An instruction or command takes ordered + object + to-infinitive. Rule: Ordered + object + to + V1.",
+        "Correct answer: The officer ordered the clerk to bring the file immediately."
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "question": "He said, \"I cannot solve this problem.\"",
+    "options": {
+      "A": "He said that he cannot solve this problem.",
+      "B": "He said that he could not solve that problem.",
+      "C": "He said that I could not solve that problem.",
+      "D": "He told that he could not solve this problem."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Cannot changes to could not, and this changes to that. Rule: Cannot → could not.",
+        "Correct answer: He said that he could not solve that problem."
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "question": "The girl said, \"Will you attend my birthday party?\"",
+    "options": {
+      "A": "The girl asked whether I would attend her birthday party.",
+      "B": "The girl asked would I attend her birthday party.",
+      "C": "The girl told me whether I will attend my birthday party.",
+      "D": "The girl asked that I attended her birthday party."
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Yes/no questions use if or whether. Will changes to would. Rule: Asked + whether/if + subject + verb.",
+        "Correct answer: The girl asked whether I would attend her birthday party."
+      ]
+    }
+  }
+]
