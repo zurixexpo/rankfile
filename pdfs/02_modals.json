@@ -1,0 +1,192 @@
+[
+  {
+    "id": 16,
+    "question": "Students ______ obey the rules of the institution.",
+    "options": {
+      "A": "might",
+      "B": "must",
+      "C": "would",
+      "D": "could"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "must",
+      "explanation": [
+        "Must expresses compulsory obligation. Rule: Must + V1 = necessity or obligation.",
+        "Correct answer: must"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "question": "______ I borrow your notebook for a day?",
+    "options": {
+      "A": "May",
+      "B": "Must",
+      "C": "Should",
+      "D": "Need"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "May",
+      "explanation": [
+        "May is used to ask for permission politely. Rule: May I + V1?",
+        "Correct answer: May"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "question": "You ______ consult a doctor if your fever continues.",
+    "options": {
+      "A": "should",
+      "B": "might",
+      "C": "would",
+      "D": "can"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "should",
+      "explanation": [
+        "Should expresses advice or recommendation. Rule: Should + V1.",
+        "Correct answer: should"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "question": "When my grandfather was young, he ______ run very fast.",
+    "options": {
+      "A": "can",
+      "B": "could",
+      "C": "must",
+      "D": "shall"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "could",
+      "explanation": [
+        "Could expresses ability in the past. Rule: Can = present ability; could = past ability.",
+        "Correct answer: could"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "question": "It ______ rain tonight according to the weather forecast.",
+    "options": {
+      "A": "might",
+      "B": "must",
+      "C": "should",
+      "D": "ought"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "might",
+      "explanation": [
+        "Might expresses possibility. Rule: Might + V1.",
+        "Correct answer: might"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "question": "You ______ not waste drinking water.",
+    "options": {
+      "A": "may",
+      "B": "should",
+      "C": "could",
+      "D": "would"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "should",
+      "explanation": [
+        "Should not advises someone against wasting water. Rule: Should not + V1.",
+        "Correct answer: should"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "question": "All candidates ______ carry their admit cards to the examination hall.",
+    "options": {
+      "A": "must",
+      "B": "might",
+      "C": "would",
+      "D": "could"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "must",
+      "explanation": [
+        "Carrying an admit card is compulsory. Rule: Must = obligation.",
+        "Correct answer: must"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "question": "______ you please help me with this question?",
+    "options": {
+      "A": "Must",
+      "B": "Would",
+      "C": "Need",
+      "D": "Might"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "Would",
+      "explanation": [
+        "Would makes a request polite. Rule: Would you please + V1?",
+        "Correct answer: Would"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "question": "We ______ respect our national heritage.",
+    "options": {
+      "A": "ought to",
+      "B": "might",
+      "C": "could",
+      "D": "would"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "ought to",
+      "explanation": [
+        "Ought to expresses moral responsibility. Rule: Ought to + V1.",
+        "Correct answer: ought to"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "question": "He ______ be at home; his car is parked outside.",
+    "options": {
+      "A": "must",
+      "B": "should not",
+      "C": "cannot",
+      "D": "need not"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "must",
+      "explanation": [
+        "The parked car provides strong evidence that he is probably at home. Rule: Must can express logical deduction.",
+        "Correct answer: must"
+      ]
+    }
+  }
+]
