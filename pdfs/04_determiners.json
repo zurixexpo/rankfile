@@ -1,0 +1,192 @@
+[
+  {
+    "id": 41,
+    "question": "There isn't ______ milk left in the refrigerator.",
+    "options": {
+      "A": "many",
+      "B": "much",
+      "C": "few",
+      "D": "several"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "much",
+      "explanation": [
+        "Milk is uncountable. Rule: Much + uncountable noun.",
+        "Correct answer: much"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "question": "______ student must submit the assignment by Monday.",
+    "options": {
+      "A": "Every",
+      "B": "Many",
+      "C": "Several",
+      "D": "Few"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "Every",
+      "explanation": [
+        "Every is followed by a singular noun. Rule: Every + singular countable noun.",
+        "Correct answer: Every"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "question": "There are ______ books on the shelf, but none of them is useful.",
+    "options": {
+      "A": "little",
+      "B": "much",
+      "C": "several",
+      "D": "any"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "several",
+      "explanation": [
+        "Books is a plural countable noun. Rule: Several + plural countable noun.",
+        "Correct answer: several"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "question": "He has ______ knowledge of computer programming.",
+    "options": {
+      "A": "many",
+      "B": "a few",
+      "C": "little",
+      "D": "several"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "little",
+      "explanation": [
+        "Knowledge is uncountable. Rule: Little + uncountable noun.",
+        "Correct answer: little"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "question": "I have visited this museum ______ times.",
+    "options": {
+      "A": "much",
+      "B": "several",
+      "C": "little",
+      "D": "any"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "several",
+      "explanation": [
+        "Times is a plural countable noun. Rule: Several + plural countable noun.",
+        "Correct answer: several"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "question": "There is ______ university near my house.",
+    "options": {
+      "A": "an",
+      "B": "a",
+      "C": "the",
+      "D": "no article"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "a",
+      "explanation": [
+        "University begins with the consonant sound /y/, not a vowel sound. Rule: A/an depends on pronunciation.",
+        "Correct answer: a"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "question": "______ of the two brothers is a doctor.",
+    "options": {
+      "A": "Either",
+      "B": "Every",
+      "C": "Much",
+      "D": "All"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "Either",
+      "explanation": [
+        "Either refers to one of two people or things. Rule: Either of + two alternatives.",
+        "Correct answer: Either"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "question": "She has ______ friends in this city, so she never feels lonely.",
+    "options": {
+      "A": "little",
+      "B": "much",
+      "C": "a few",
+      "D": "any"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "a few",
+      "explanation": [
+        "A few means some and has a positive meaning. Rule: A few + plural countable noun.",
+        "Correct answer: a few"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "question": "______ Ganga is considered a sacred river.",
+    "options": {
+      "A": "A",
+      "B": "An",
+      "C": "The",
+      "D": "No article"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "The",
+      "explanation": [
+        "The is used before names of rivers. Rule: The + river names.",
+        "Correct answer: The"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "question": "There is hardly ______ sugar in the jar.",
+    "options": {
+      "A": "some",
+      "B": "any",
+      "C": "many",
+      "D": "few"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "any",
+      "explanation": [
+        "Any is commonly used with negative expressions such as hardly. Rule: Hardly + any.",
+        "Correct answer: any"
+      ]
+    }
+  }
+]
