@@ -1,0 +1,192 @@
+[
+  {
+    "id": 76,
+    "question": "I know the boy ______ won the competition.",
+    "options": {
+      "A": "which",
+      "B": "who",
+      "C": "whom",
+      "D": "whose"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "who",
+      "explanation": [
+        "Who is used for a person acting as the subject of a relative clause. Rule: Who = person as subject.",
+        "Correct answer: who"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "question": "This is the house ______ I was born.",
+    "options": {
+      "A": "where",
+      "B": "which",
+      "C": "who",
+      "D": "whose"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "where",
+      "explanation": [
+        "Where refers to a place. Rule: Where = place.",
+        "Correct answer: where"
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "question": "I will call you when I ______ home.",
+    "options": {
+      "A": "reached",
+      "B": "will reach",
+      "C": "reach",
+      "D": "reaching"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "reach",
+      "explanation": [
+        "In future time clauses beginning with when, the present simple is used. Rule: When + present simple for future reference.",
+        "Correct answer: reach"
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "question": "The book ______ you gave me is very interesting.",
+    "options": {
+      "A": "who",
+      "B": "whom",
+      "C": "which",
+      "D": "whose"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "which",
+      "explanation": [
+        "Which is used for things and objects. Rule: Which = things.",
+        "Correct answer: which"
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "question": "She worked hard so that she ______ pass the examination.",
+    "options": {
+      "A": "might",
+      "B": "must",
+      "C": "can",
+      "D": "should have"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "might",
+      "explanation": [
+        "Might expresses purpose in a past-tense context. Rule: So that + might/could for past purpose.",
+        "Correct answer: might"
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "question": "I do not know ______ he is absent today.",
+    "options": {
+      "A": "why",
+      "B": "whose",
+      "C": "whom",
+      "D": "which"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "why",
+      "explanation": [
+        "Why introduces an indirect question about a reason. Rule: Why = reason.",
+        "Correct answer: why"
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "question": "The man ______ son is a doctor lives next door.",
+    "options": {
+      "A": "who",
+      "B": "whom",
+      "C": "whose",
+      "D": "which"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "whose",
+      "explanation": [
+        "Whose indicates possession. Rule: Whose = possession.",
+        "Correct answer: whose"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "question": "Although he was tired, he ______ continued working.",
+    "options": {
+      "A": "but",
+      "B": "yet",
+      "C": "because",
+      "D": "so that"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "yet",
+      "explanation": [
+        "Although introduces the contrast. 'Yet' can reinforce the contrast in the main clause, though the sentence is more natural as: 'Although he was tired, he continued working.' Rule: Although introduces a concessive clause.",
+        "Correct answer: yet"
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "question": "You can take ______ book you like.",
+    "options": {
+      "A": "whichever",
+      "B": "whoever",
+      "C": "wherever",
+      "D": "whenever"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "whichever",
+      "explanation": [
+        "Whichever refers to any one from a particular group. Rule: Whichever = any one that.",
+        "Correct answer: whichever"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "question": "We stayed indoors because ______.",
+    "options": {
+      "A": "it was raining heavily",
+      "B": "although it was raining",
+      "C": "but it was raining",
+      "D": "despite it was raining"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "it was raining heavily",
+      "explanation": [
+        "Because introduces a reason clause containing a subject and a verb. Rule: Because + subject + verb.",
+        "Correct answer: it was raining heavily"
+      ]
+    }
+  }
+]
