@@ -1,0 +1,287 @@
+[
+  {
+    "id": 1,
+    "question": "By the time we reached the railway station, the train ______.",
+    "options": {
+      "A": "leaves",
+      "B": "had left",
+      "C": "has left",
+      "D": "was leave"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "had left",
+      "explanation": [
+        "The train departed before we reached the station. The earlier of two past actions takes the past perfect tense. Rule: Had + V3.",
+        "Correct answer: had left"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "question": "She ______ for the examination since morning.",
+    "options": {
+      "A": "prepares",
+      "B": "prepared",
+      "C": "has been preparing",
+      "D": "had prepare"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "has been preparing",
+      "explanation": [
+        "The action started in the past and continues in the present. Rule: Has/have been + V-ing.",
+        "Correct answer: has been preparing"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "question": "Neither of the students ______ completed the assignment yet.",
+    "options": {
+      "A": "have",
+      "B": "has",
+      "C": "are",
+      "D": "were"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "has",
+      "explanation": [
+        "Neither is treated as singular in standard examination grammar. Rule: Neither of + plural noun + singular verb.",
+        "Correct answer: has"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "question": "When I entered the classroom, the teacher ______ the lesson.",
+    "options": {
+      "A": "explains",
+      "B": "has explained",
+      "C": "was explaining",
+      "D": "will explain"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "was explaining",
+      "explanation": [
+        "The teaching was already in progress when I entered. Rule: Was/were + V-ing.",
+        "Correct answer: was explaining"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "question": "The sun ______ in the east.",
+    "options": {
+      "A": "rose",
+      "B": "rises",
+      "C": "is rising",
+      "D": "has risen"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "rises",
+      "explanation": [
+        "Universal truths are expressed in the simple present tense. Rule: Universal truth → simple present.",
+        "Correct answer: rises"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "question": "If it rains tomorrow, we ______ at home.",
+    "options": {
+      "A": "stayed",
+      "B": "would stay",
+      "C": "will stay",
+      "D": "had stayed"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "will stay",
+      "explanation": [
+        "This is a first conditional sentence describing a possible future event. Rule: If + present simple, will + V1.",
+        "Correct answer: will stay"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "question": "By next December, my brother ______ his graduation.",
+    "options": {
+      "A": "completes",
+      "B": "completed",
+      "C": "will have completed",
+      "D": "has completed"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "will have completed",
+      "explanation": [
+        "The action will be completed before a specified future time. Rule: Will have + V3.",
+        "Correct answer: will have completed"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "question": "I ______ him for the last five years.",
+    "options": {
+      "A": "know",
+      "B": "knew",
+      "C": "have known",
+      "D": "am knowing"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "have known",
+      "explanation": [
+        "Knowing someone is a continuing state that started in the past. Rule: Have/has + V3.",
+        "Correct answer: have known"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "question": "The children ______ in the garden when it started raining.",
+    "options": {
+      "A": "play",
+      "B": "were playing",
+      "C": "have played",
+      "D": "will play"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "were playing",
+      "explanation": [
+        "Playing was an ongoing past action interrupted by the rain. Rule: Past continuous + when + simple past.",
+        "Correct answer: were playing"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "question": "The committee ______ its decision yesterday.",
+    "options": {
+      "A": "announces",
+      "B": "announced",
+      "C": "has announce",
+      "D": "announcing"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "announced",
+      "explanation": [
+        "Yesterday indicates a completed past action. Rule: Yesterday/ago/last week → simple past.",
+        "Correct answer: announced"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "question": "She usually ______ to school by bus.",
+    "options": {
+      "A": "go",
+      "B": "goes",
+      "C": "going",
+      "D": "gone"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "goes",
+      "explanation": [
+        "She is third-person singular, so the verb takes -s. Rule: He/she/it + V1(s/es).",
+        "Correct answer: goes"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "question": "The patient ______ before the doctor arrived.",
+    "options": {
+      "A": "dies",
+      "B": "has died",
+      "C": "had died",
+      "D": "is dying"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "had died",
+      "explanation": [
+        "The patient's death happened before the doctor arrived. Rule: Earlier past action → past perfect.",
+        "Correct answer: had died"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "question": "I ______ my homework before my father comes home.",
+    "options": {
+      "A": "will finish",
+      "B": "finished",
+      "C": "have finishing",
+      "D": "had finish"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "will finish",
+      "explanation": [
+        "The main clause refers to a future action that will be completed before the father comes home. 'Will finish' is the future simple form. Rule: Will + V1.",
+        "Correct answer: will finish"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "question": "They ______ this house since 2018.",
+    "options": {
+      "A": "own",
+      "B": "owned",
+      "C": "have owned",
+      "D": "are owning"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "have owned",
+      "explanation": [
+        "Ownership started in 2018 and continues in the present. Rule: Since + starting point; present perfect for continuing states.",
+        "Correct answer: have owned"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "question": "While the students ______ the examination, the electricity went off.",
+    "options": {
+      "A": "take",
+      "B": "took",
+      "C": "were taking",
+      "D": "have taken"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "were taking",
+      "explanation": [
+        "The examination was in progress when the electricity went off. Rule: While + past continuous.",
+        "Correct answer: were taking"
+      ]
+    }
+  }
+]
