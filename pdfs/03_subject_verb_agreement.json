@@ -1,0 +1,287 @@
+[
+  {
+    "id": 26,
+    "question": "Each of the participants ______ given a certificate.",
+    "options": {
+      "A": "were",
+      "B": "have",
+      "C": "was",
+      "D": "are"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "was",
+      "explanation": [
+        "Each is singular and takes a singular verb. Rule: Each of + plural noun + singular verb.",
+        "Correct answer: was"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "question": "The quality of these products ______ improved considerably.",
+    "options": {
+      "A": "have",
+      "B": "has",
+      "C": "are",
+      "D": "were"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "has",
+      "explanation": [
+        "The main subject is quality, not products. Rule: The verb agrees with the main subject.",
+        "Correct answer: has"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "question": "Neither the principal nor the teachers ______ present at the meeting.",
+    "options": {
+      "A": "was",
+      "B": "is",
+      "C": "were",
+      "D": "has"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "were",
+      "explanation": [
+        "The verb agrees with the nearer subject, teachers. Rule: Neither...nor → agree with the nearest subject.",
+        "Correct answer: were"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "question": "Mathematics ______ an interesting subject.",
+    "options": {
+      "A": "are",
+      "B": "were",
+      "C": "is",
+      "D": "have"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "is",
+      "explanation": [
+        "Mathematics is treated as singular when referring to the academic subject. Rule: Mathematics + singular verb.",
+        "Correct answer: is"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "question": "A number of students ______ absent today.",
+    "options": {
+      "A": "is",
+      "B": "are",
+      "C": "was",
+      "D": "has"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "are",
+      "explanation": [
+        "A number of means several and takes a plural verb. Rule: A number of + plural verb.",
+        "Correct answer: are"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "question": "The number of applicants ______ increased this year.",
+    "options": {
+      "A": "have",
+      "B": "are",
+      "C": "has",
+      "D": "were"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "has",
+      "explanation": [
+        "The number refers to the total quantity and takes a singular verb. Rule: The number of + singular verb.",
+        "Correct answer: has"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "question": "Bread and butter ______ my favourite breakfast.",
+    "options": {
+      "A": "are",
+      "B": "is",
+      "C": "were",
+      "D": "have"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "is",
+      "explanation": [
+        "Bread and butter is treated as one combined meal here. Rule: Two nouns expressing one combined idea may take a singular verb.",
+        "Correct answer: is"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "question": "One of my friends ______ in Delhi.",
+    "options": {
+      "A": "live",
+      "B": "lives",
+      "C": "living",
+      "D": "have lived"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "lives",
+      "explanation": [
+        "The main subject is one, which is singular. Rule: One of + plural noun + singular verb.",
+        "Correct answer: lives"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "question": "The news ______ shocking.",
+    "options": {
+      "A": "are",
+      "B": "were",
+      "C": "is",
+      "D": "have"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "is",
+      "explanation": [
+        "News is an uncountable singular noun. Rule: News + singular verb.",
+        "Correct answer: is"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "question": "Either Rohan or his brothers ______ responsible for this work.",
+    "options": {
+      "A": "is",
+      "B": "was",
+      "C": "are",
+      "D": "has"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "are",
+      "explanation": [
+        "Brothers is the nearer subject and is plural. Rule: Either...or → agree with the nearest subject.",
+        "Correct answer: are"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "question": "The furniture in this room ______ very expensive.",
+    "options": {
+      "A": "are",
+      "B": "is",
+      "C": "were",
+      "D": "have"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "is",
+      "explanation": [
+        "Furniture is an uncountable noun. Rule: Furniture + singular verb.",
+        "Correct answer: is"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "question": "Everyone ______ to succeed in life.",
+    "options": {
+      "A": "want",
+      "B": "wanting",
+      "C": "wants",
+      "D": "have wanted"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "wants",
+      "explanation": [
+        "Everyone is grammatically singular. Rule: Everyone/everybody/someone/nobody + singular verb.",
+        "Correct answer: wants"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "question": "The captain, along with his players, ______ ready for the match.",
+    "options": {
+      "A": "are",
+      "B": "were",
+      "C": "is",
+      "D": "have"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "is",
+      "explanation": [
+        "The main subject is captain. Along with his players does not change the subject's number. Rule: Along with/as well as/together with do not change the main subject.",
+        "Correct answer: is"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "question": "Ten kilometres ______ a long distance to walk.",
+    "options": {
+      "A": "are",
+      "B": "is",
+      "C": "were",
+      "D": "have"
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "is",
+      "explanation": [
+        "Ten kilometres is treated as one distance. Rule: Measurements treated as one unit take singular verbs.",
+        "Correct answer: is"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "question": "Neither of the two answers ______ correct.",
+    "options": {
+      "A": "are",
+      "B": "were",
+      "C": "is",
+      "D": "have"
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "is",
+      "explanation": [
+        "Neither is singular. Rule: Neither of + plural noun + singular verb.",
+        "Correct answer: is"
+      ]
+    }
+  }
+]
