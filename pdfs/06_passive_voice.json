@@ -1,0 +1,192 @@
+[
+  {
+    "id": 66,
+    "question": "The police arrested the thief.",
+    "options": {
+      "A": "The thief arrested the police.",
+      "B": "The thief was arrested by the police.",
+      "C": "The thief is arrested by the police.",
+      "D": "The thief had arrested by the police."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Simple past passive uses was/were + V3. Rule: Object + was/were + V3.",
+        "Correct answer: The thief was arrested by the police."
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "question": "They are constructing a new bridge.",
+    "options": {
+      "A": "A new bridge is constructed by them.",
+      "B": "A new bridge was constructed by them.",
+      "C": "A new bridge is being constructed by them.",
+      "D": "A new bridge has been constructed by them."
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Present continuous passive uses is/am/are being + V3. Rule: Is/are + V-ing → is/are being + V3.",
+        "Correct answer: A new bridge is being constructed by them."
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "question": "She has completed the project.",
+    "options": {
+      "A": "The project has been completed by her.",
+      "B": "The project was completed by her.",
+      "C": "The project is completed by her.",
+      "D": "The project had completed by her."
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Present perfect passive uses has/have been + V3. Rule: Has/have + V3 → has/have been + V3.",
+        "Correct answer: The project has been completed by her."
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "question": "The teacher will announce the results tomorrow.",
+    "options": {
+      "A": "The results will announce tomorrow.",
+      "B": "The results will be announced by the teacher tomorrow.",
+      "C": "The results are announced tomorrow.",
+      "D": "The results have been announced tomorrow."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Future simple passive uses will be + V3. Rule: Will + V1 → will be + V3.",
+        "Correct answer: The results will be announced by the teacher tomorrow."
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "question": "Someone has stolen my bicycle.",
+    "options": {
+      "A": "My bicycle has been stolen.",
+      "B": "My bicycle was stolen by someone.",
+      "C": "My bicycle is being stolen.",
+      "D": "My bicycle had stolen."
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "The original sentence is in present perfect. The indefinite subject someone can be omitted. Rule: Has/have + V3 → has/have been + V3.",
+        "Correct answer: My bicycle has been stolen."
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "question": "The workers were repairing the road.",
+    "options": {
+      "A": "The road was repaired by the workers.",
+      "B": "The road was being repaired by the workers.",
+      "C": "The road is being repaired by the workers.",
+      "D": "The road had been repaired by the workers."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Past continuous passive uses was/were being + V3. Rule: Was/were + V-ing → was/were being + V3.",
+        "Correct answer: The road was being repaired by the workers."
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "question": "Open the door.",
+    "options": {
+      "A": "Let the door be opened.",
+      "B": "The door is opened.",
+      "C": "The door was opened.",
+      "D": "Let the door opened."
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "An imperative sentence can be converted using Let. Rule: Let + object + be + V3.",
+        "Correct answer: Let the door be opened."
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "question": "People speak English all over the world.",
+    "options": {
+      "A": "English was spoken all over the world.",
+      "B": "English is spoken all over the world.",
+      "C": "English has spoken all over the world.",
+      "D": "English speaks all over the world."
+    },
+    "correctOption": "B",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Simple present passive uses is/am/are + V3. Rule: V1 → is/am/are + V3.",
+        "Correct answer: English is spoken all over the world."
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "question": "Did the manager approve your application?",
+    "options": {
+      "A": "Was your application approved by the manager?",
+      "B": "Is your application approved by the manager?",
+      "C": "Has your application approved by the manager?",
+      "D": "Did your application approved by the manager?"
+    },
+    "correctOption": "A",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Simple past interrogative passive uses Was/Were before the subject. Rule: Did + subject + V1 → Was/Were + object + V3?",
+        "Correct answer: Was your application approved by the manager?"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "question": "They had finished the work before sunset.",
+    "options": {
+      "A": "The work has been finished before sunset.",
+      "B": "The work was finished before sunset.",
+      "C": "The work had been finished before sunset.",
+      "D": "The work is finished before sunset."
+    },
+    "correctOption": "C",
+    "solution": {
+      "incorrectPart": "",
+      "correctPart": "",
+      "explanation": [
+        "Past perfect passive uses had been + V3. Rule: Had + V3 → had been + V3.",
+        "Correct answer: The work had been finished before sunset."
+      ]
+    }
+  }
+]
